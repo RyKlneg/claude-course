@@ -1,0 +1,9 @@
+ ⚠ Port 3000 is in use, using available port 3001 instead.
+   ▲ Next.js 15.3.3 (Turbopack)
+   - Local:        http://localhost:3001
+   - Network:      http://192.168.0.200:3001
+   - Environments: .env
+
+ ✓ Starting...
+ ✓ Compiled middleware in 140ms
+ ✓ Ready in 1345ms
